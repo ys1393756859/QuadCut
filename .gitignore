@@ -1,0 +1,6 @@
+node_modules/
+out/
+test/fixtures/*.mp4
+*.log
+*.dec.json
+draft_cover.jpg

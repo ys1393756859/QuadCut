@@ -1,0 +1,12 @@
+{
+  "name": "nle-stitch-sdk",
+  "version": "0.1.0",
+  "description": "一条时间线 → 剪映(加密草稿包) / DaVinci Resolve(FCPXML) / Premiere(FCP7 XML) / EDL 工程包生成 SDK",
+  "main": "src/index.js",
+  "bin": { "nle-stitch": "cli.js" },
+  "scripts": {
+    "test": "node test/run_test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
